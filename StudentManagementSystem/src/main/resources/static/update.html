@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Student</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <nav>
+    <a href="add.html">Add Student</a>
+    <a href="get.html">Get Students</a>
+    <a href="search.html">Search</a>
+    <a href="update.html">Update</a>
+    <a href="delete.html">Delete</a>
+</nav>
+
+<h2>Update Student</h2>
+
+<input type="number" id="updateId" placeholder="Student ID"><br><br>
+
+<input type="text" id="updateName" placeholder="Name"><br><br>
+
+<input type="email" id="updateEmail" placeholder="Email"><br><br>
+
+<input type="text" id="updateDepartment" placeholder="Department"><br><br>
+
+<select id="updateGender">
+    <option>Male</option>
+    <option>Female</option>
+    <option>Other</option>
+</select>
+
+<br><br>
+
+<input type="date" id="updateDob"><br><br>
+
+<input type="number" id="updatePhone" placeholder="Phone"><br><br>
+
+<button onclick="updateStudent()">
+Update Student
+</button>
+
+<script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Students</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <nav>
+    <a href="add.html">Add Student</a>
+    <a href="get.html">Get Students</a>
+    <a href="search.html">Search</a>
+    <a href="update.html">Update</a>
+    <a href="delete.html">Delete</a>
+</nav>
+
+<h2>All Students</h2>
+
+<button onclick="getAllStudents()">
+Load Students
+</button>
+
+<table border="1">
+
+<thead>
+
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Email</th>
+<th>Department</th>
+<th>Gender</th>
+<th>DOB</th>
+<th>Phone</th>
+</tr>
+
+</thead>
+
+<tbody id="studentTable"></tbody>
+
+</table>
+
+<script src="./script.js"></script>
+
+</body>
+</html>
